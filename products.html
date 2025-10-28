@@ -1,0 +1,8 @@
+<html><body class="p-4"><h3>Mahsulotlar</h3>
+<form method="POST">
+<input name="name" placeholder="Mahsulot nomi" required>
+<select name="unit"><option>metr</option><option>kg</option><option>litr</option><option>dona</option></select>
+<button>Qo'shish</button>
+</form><table border="1"><tr><th>ID</th><th>Nomi</th><th>Birlik</th></tr>
+{% for p in products %}<tr><td>{{p[0]}}</td><td>{{p[1]}}</td><td>{{p[2]}}</td></tr>{% endfor %}</table>
+<a href="/">Orqaga</a></body></html>

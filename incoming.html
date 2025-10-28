@@ -1,0 +1,6 @@
+<html><body class="p-4"><h3>Kirim</h3>
+<form method="POST">
+<select name="product">{% for p in products %}<option value="{{p[0]}}">{{p[1]}}</option>{% endfor %}</select>
+<input name="qty" type="number" step="0.01" placeholder="Miqdori" required>
+<input name="price" type="number" step="0.01" placeholder="Narxi" required>
+<button>Saqlash</button></form><a href="/">Orqaga</a></body></html>

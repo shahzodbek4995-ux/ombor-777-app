@@ -1,0 +1,5 @@
+<html><body class="p-4"><h3>Korxonalar</h3>
+<form method="POST"><input name="name" placeholder="Korxona nomi" required><button>Qo'shish</button></form>
+<table border="1"><tr><th>ID</th><th>Nomi</th></tr>
+{% for c in companies %}<tr><td>{{c[0]}}</td><td>{{c[1]}}</td></tr>{% endfor %}</table>
+<a href="/">Orqaga</a></body></html>
